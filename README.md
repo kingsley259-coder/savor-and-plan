@@ -17,6 +17,9 @@ The MySQL schema has 11 InnoDB tables and 14 foreign keys. Junction tables conne
 
 PHP (PDO), MySQL, HTML, CSS, and JavaScript. The course project was developed and documented for local use with MAMP.
 
-## Repository status
+## Download and run locally
 
-This repository currently contains the project overview only. The source archive and reproducible setup steps will be added after the submitted files have been reviewed for sharing.
+- [Reviewed source archive](savor-and-plan-source.zip): the PHP app, assets, schema and seed data, and a local setup guide.
+- [Browse the MySQL export](SmartRecipeMealPlanning_Final.sql): tables, constraints, triggers, and fictional seed data.
+
+Extract the archive into your local Apache document root. Import the SQL only into a **disposable local database**: the export recreates the project's tables. Copy the example config and supply your own local database settings. The seeded account passwords were removed; sign up for a fresh local account. Original image credits are included in the archive.
